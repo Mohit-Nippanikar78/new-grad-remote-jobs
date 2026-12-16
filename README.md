@@ -3,14 +3,14 @@
 Remote internships and entry-level jobs that are open worldwide, plus a second list open to India. Updated daily.
 
 <!-- LIST:START -->
-**129 remote internships and entry-level jobs** posted in the last 30 days, newest first.
+**150 remote internships and entry-level jobs** posted in the last 30 days, newest first.
 
 This list is rebuilt every day from jobs that [IsItRemote](https://isitremote.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) reads straight from company career pages, not from reposts. A job counts as new grad when it is labelled internship or entry level. "Open worldwide" and "open to India" come from what each posting says about where you can work from; how we decide is explained on [how it works](https://isitremote.com/how-it-works?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs).
 
 Want filters (role, country, salary) or more jobs? See the full live board: **[remote internships](https://isitremote.com/internships?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs)** or **[entry-level remote jobs](https://isitremote.com/remote-jobs?level=entry&utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs)**.
 
-- [Open worldwide](#open-worldwide) (58)
-- [Open to India](#open-to-india) (71)
+- [Open worldwide](#open-worldwide) (61)
+- [Open to India](#open-to-india) (89)
 
 ### Open worldwide
 
@@ -18,13 +18,19 @@ Internships and entry-level remote jobs you can do from any country.
 
 | Company | Role | Where you can work from | Posted |
 | --- | --- | --- | --- |
+| 20four7VA | [CPT-11900 Compliance Case Management and Quality Control Virtual Assistant](https://isitremote.com/job/1153898-cpt-11900-compliance-case-management-and-quality-control-virtual-assis?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-15 |
+| 20four7VA | [CPT-11901 Healthcare Digital Marketing Virtual Assistant](https://isitremote.com/job/1153932-cpt-11901-healthcare-digital-marketing-virtual-assistant-at-20four7va?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-15 |
+| Appetiser Apps | [Junior Full-Stack Developer](https://isitremote.com/job/1295434-junior-full-stack-developer-at-appetiser-apps?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-15 |
+| Liftu.tech | [Inside Sales Intern](https://isitremote.com/job/1296117-inside-sales-intern-at-liftu-tech?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-14 |
+| 20four7VA | [CPT-11890 Shopify Product Listing and E-commerce Virtual Assistant](https://isitremote.com/job/1153885-cpt-11890-shopify-product-listing-and-e-commerce-virtual-assistant-at?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-14 |
+| 20four7VA | [CPT-11849 Diagnostic Lab Administrative Virtual Assistant](https://isitremote.com/job/847048-cpt-11849-diagnostic-lab-administrative-virtual-assistant-at-20four7va?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-14 |
+| CirroCraft | [Product Design Intern](https://isitremote.com/job/1115399-product-design-intern-at-cirrocraft?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-14 |
+| LAULAU | [Executive Assistant](https://isitremote.com/job/803826-executive-assistant-at-laulau?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-13 |
 | 20four7VA | [CPT-11624 Finance & Tax Support Virtual Assistant](https://isitremote.com/job/29072-cpt-11624-finance-and-tax-support-virtual-assistant-at-20four7va?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-11 |
-| Bicycle Health | [Provider (Physician Assistant/Nurse Practitioner) - West Region](https://isitremote.com/job/207978-provider-physician-assistant-nurse-practitioner-west-region-at-bicycle?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-11 |
 | 20four7VA | [CPT-11857 Patient Coordination and Healthcare Support Virtual Assistant](https://isitremote.com/job/28899-cpt-11857-patient-coordination-and-healthcare-support-virtual-assistan?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-11 |
 | LauLau Offshore and Nearshore Staffing | [Executive Assistant](https://isitremote.com/job/74157-executive-assistant-at-laulau-offshore-and-nearshore-staffing?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-11 |
 | 20four7VA | [CPT-11417 E-Commerce Content & Catalog Virtual Assistant](https://isitremote.com/job/28917-cpt-11417-e-commerce-content-and-catalog-virtual-assistant-at-20four7v?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-11 |
 | 20four7VA | [CPT-11808 Event Content & Creative Marketing Virtual Assistant](https://isitremote.com/job/29133-cpt-11808-event-content-and-creative-marketing-virtual-assistant-at-20?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-10 |
-| All Your BI | [US Travel Coordinator Intern](https://isitremote.com/job/194272-us-travel-coordinator-intern-at-all-your-bi?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-10 |
 | 20four7VA | [CPT-11767 Photoshop Graphic Design & Photo Production Virtual Assistant](https://isitremote.com/job/28912-cpt-11767-photoshop-graphic-design-and-photo-production-virtual-assist?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-09 |
 | 20four7VA | [B-CPT-11640 Bilingual Administrative & Operations Coordinator Virtual Assistant](https://isitremote.com/job/29092-b-cpt-11640-bilingual-administrative-and-operations-coordinator-virtua?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-09 |
 | 20four7VA | [CPT-11872 Healthcare Logistics Operations and Business Development Virtual Assistant](https://isitremote.com/job/28977-cpt-11872-healthcare-logistics-operations-and-business-development-vir?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-09 |
@@ -49,13 +55,10 @@ Internships and entry-level remote jobs you can do from any country.
 | 20four7VA | [CPT-11837 Executive & Operations Virtual Assistant](https://isitremote.com/job/28980-cpt-11837-executive-and-operations-virtual-assistant-at-20four7va?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-04 |
 | 20four7VA | [CPT-11762 Medical Scribe & Charting Virtual Assistant](https://isitremote.com/job/28935-cpt-11762-medical-scribe-and-charting-virtual-assistant-at-20four7va?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-04 |
 | Park West Gallery | [Cruise Ship Art Sales Associate-Auctioneer Apprenticeship \| Worldwide](https://isitremote.com/job/83751-cruise-ship-art-sales-associate-auctioneer-apprenticeship-worldwide-at?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-04 |
-| Enveritas | [Junior Data Analyst – Latin America](https://isitremote.com/job/213220-junior-data-analyst-latin-america-at-enveritas?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-04 |
 | 20four7VA | [CPT-11734 Executive & Business Administrative Support Virtual Assistant](https://isitremote.com/job/29068-cpt-11734-executive-and-business-administrative-support-virtual-assist?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-03 |
 | 20four7VA | [CPT-11829 Partnership Outreach & Business Development Virtual Assistant](https://isitremote.com/job/29008-cpt-11829-partnership-outreach-and-business-development-virtual-assist?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-03 |
 | 20four7VA | [CPT-11552 Medical Scribe & Clinical Documentation Virtual Assistant](https://isitremote.com/job/29061-cpt-11552-medical-scribe-and-clinical-documentation-virtual-assistant?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-12-01 |
-| Daybreak Health | [Associate Therapist (APC) — Remote\| Free Supervision](https://isitremote.com/job/166186-associate-therapist-apc-remote-free-supervision-at-daybreak-health?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-11-30 |
 | 20four7VA | [I-CPT-0001 PHP Developer (WordPress)](https://isitremote.com/job/28960-i-cpt-0001-php-developer-wordpress-at-20four7va?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-11-30 |
-| BaubleBar | [Assistant Controller - Remote](https://isitremote.com/job/202926-assistant-controller-remote-at-baublebar?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-11-30 |
 | 20four7VA | [CPT-11835 Product Video Editing & Amazon Content Virtual Assistant](https://isitremote.com/job/29025-cpt-11835-product-video-editing-and-amazon-content-virtual-assistant-a?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-11-25 |
 | 20four7VA | [CPT-11818 Logistics Operations & Driver Support Virtual Assistant](https://isitremote.com/job/29079-cpt-11818-logistics-operations-and-driver-support-virtual-assistant-at?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-11-25 |
 | 20four7VA | [CPT-11852 Administrative & Database Support Virtual Assistant](https://isitremote.com/job/28970-cpt-11852-administrative-and-database-support-virtual-assistant-at-20f?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Worldwide | 2026-11-24 |
@@ -83,12 +86,44 @@ Remote internships and entry-level jobs open to people in India (but not worldwi
 
 | Company | Role | Where you can work from | Posted |
 | --- | --- | --- | --- |
+| Miratech | [Junior DevOps Engineer](https://isitremote.com/job/1225639-junior-devops-engineer-at-miratech?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| Datawise | [Frontend Developer Intern](https://isitremote.com/job/1295084-frontend-developer-intern-at-datawise?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| Jobgether | [Shopify Product Listing and E-commerce Virtual Assistant](https://isitremote.com/job/1137140-shopify-product-listing-and-e-commerce-virtual-assistant-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| Jobgether | [Diagnostic Lab Administrative Virtual Assistant](https://isitremote.com/job/1133668-diagnostic-lab-administrative-virtual-assistant-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| AECOM | [Assistant Engineer - Water Science (Hydro-chemistry)](https://isitremote.com/job/1294928-assistant-engineer-water-science-hydro-chemistry-at-aecom?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| Jobgether | [Compliance Case Management and Quality Control Virtual Assistant](https://isitremote.com/job/1134187-compliance-case-management-and-quality-control-virtual-assistant-at-jo?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| Jobgether | [Operations Associate (Finance)](https://isitremote.com/job/1135467-operations-associate-finance-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| CSG | [Software Development Engineer I-2](https://isitremote.com/job/1295073-software-development-engineer-i-2-at-csg?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| OBRELA | [Associate Security Engineer](https://isitremote.com/job/1238804-associate-security-engineer-at-obrela?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-15 |
+| Arcturus Consulting Services | [Automation Intern](https://isitremote.com/job/1295440-automation-intern-at-arcturus-consulting-services?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| HighLevel | [BDR Support Apprentice](https://isitremote.com/job/1115029-bdr-support-apprentice-at-highlevel?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Vilambo Private Limited | [AI-Automation Engineer Intern](https://isitremote.com/job/1115256-ai-automation-engineer-intern-at-vilambo-private-limited?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Leo Solutions | [Sales Intern](https://isitremote.com/job/1115073-sales-intern-at-leo-solutions?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Bangladesh, Belgium, Switzerland, Cyprus +24 more | 2026-12-14 |
+| Makers's Muse | [Video editor & Reel Creator](https://isitremote.com/job/1115094-video-editor-and-reel-creator-at-makers-s-muse?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Makers's Muse | [Social Media Creator](https://isitremote.com/job/1115092-social-media-creator-at-makers-s-muse?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| WebEngage | [Growth Associate, Mar-tech](https://isitremote.com/job/405313-growth-associate-mar-tech-at-webengage?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Jobgether | [Finance Admin Assistant](https://isitremote.com/job/1134309-finance-admin-assistant-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Jobgether | [Outbound Sales and Appointment Setting Virtual Assistant](https://isitremote.com/job/434666-outbound-sales-and-appointment-setting-virtual-assistant-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Jobgether | [Healthcare Logistics Operations and Business Development Virtual Assistant](https://isitremote.com/job/433174-healthcare-logistics-operations-and-business-development-virtual-assis?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Jobgether | [Event Content & Creative Marketing Virtual Assistant](https://isitremote.com/job/433192-event-content-and-creative-marketing-virtual-assistant-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Jobgether | [Teaching Assistant: Foundational Digital Skills (Somali speaking)](https://isitremote.com/job/439676-teaching-assistant-foundational-digital-skills-somali-speaking-at-jobg?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| ZeroRisk Labs | [Cyber Security Intern](https://isitremote.com/job/801867-cyber-security-intern-at-zerorisk-labs?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Mintskill HR Solutions LLP | [Content & Creative Media Intern](https://isitremote.com/job/801713-content-and-creative-media-intern-at-mintskill-hr-solutions-llp?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-14 |
+| Satoricraft | [Executive Assistant](https://isitremote.com/job/802246-executive-assistant-at-satoricraft?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| Percpktika Brand Lab | [Business Development Internship](https://isitremote.com/job/802211-business-development-internship-at-percpktika-brand-lab?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| Benchmark Construction Technology Corp | [Junior Software Engineer - Backend and Optimisation](https://isitremote.com/job/801920-junior-software-engineer-backend-and-optimisation-at-benchmark-constru?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| ElbeFruit GmbH | [Accounting Associate](https://isitremote.com/job/802012-accounting-associate-at-elbefruit-gmbh?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| Sage | [Associate Managing Editor](https://isitremote.com/job/802245-associate-managing-editor-at-sage?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| Mintskill HR Solutions LLP | [Internship - Talent Acquisition / Recruitment](https://isitremote.com/job/802603-internship-talent-acquisition-recruitment-at-mintskill-hr-solutions-ll?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| Cirqllabs | [Python Developer Intern](https://isitremote.com/job/802859-python-developer-intern-at-cirqllabs?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| Vilambo Private Limited | [AI Automation Engineer Intern](https://isitremote.com/job/803596-ai-automation-engineer-intern-at-vilambo-private-limited?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| Peakflo | [Human Resources (HR) Intern (Paid - India/Remote)](https://isitremote.com/job/803490-human-resources-hr-intern-paid-india-remote-at-peakflo?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
+| Sherweb | [Developer I, Tests](https://isitremote.com/job/803966-developer-i-tests-at-sherweb?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
 | Climatefundmanagers | [Investment Associate (New Delhi, India) - Hybrid](https://isitremote.com/job/401966-investment-associate-new-delhi-india-hybrid-at-climatefundmanagers?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
 | Coventek | [Travel Content Intern](https://isitremote.com/job/211885-travel-content-intern-at-coventek?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
 | dharmannstudios | [Assistant Editor](https://isitremote.com/job/100386-assistant-editor-at-dharmannstudios?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
 | securonix | [SIEM Engineer I](https://isitremote.com/job/66616-siem-engineer-i-at-securonix?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
 | Forbes Advisor | [Associate Content Producer](https://isitremote.com/job/56462-associate-content-producer-at-forbes-advisor?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
-| WebEngage | [Growth Associate, Mar-tech](https://isitremote.com/job/405313-growth-associate-mar-tech-at-webengage?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
 | Give | [Creative Intern](https://isitremote.com/job/405055-creative-intern-at-give?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
 | Infotechtion | [Jr QA/Testing Engineer](https://isitremote.com/job/405492-jr-qa-testing-engineer-at-infotechtion?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
 | Learnlight | [Assistant Controller, English Speaker](https://isitremote.com/job/405501-assistant-controller-english-speaker-at-learnlight?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-13 |
@@ -110,7 +145,6 @@ Remote internships and entry-level jobs open to people in India (but not worldwi
 | Co-Impact | [Program and Administrative Assistant, Asia](https://isitremote.com/job/408319-program-and-administrative-assistant-asia-at-co-impact?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-12 |
 | Parexel | [Regulatory Affair Associate, Biologics- Annual Reports/ Renewals](https://isitremote.com/job/409348-regulatory-affair-associate-biologics-annual-reports-renewals-at-parex?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-12 |
 | Vulcury | [Software Development Intern — Cloud & DevOps (AWS)](https://isitremote.com/job/409836-software-development-intern-cloud-and-devops-aws-at-vulcury?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-12 |
-| Alpaca | [Trading Ops Associate - APAC](https://isitremote.com/job/150755-trading-ops-associate-apac-at-alpaca?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Australia, Bangladesh, China, Hong Kong SAR China +14 more | 2026-12-11 |
 | Jobgether | [Associate Technical Support l](https://isitremote.com/job/22837-associate-technical-support-l-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-11 |
 | Aphex | [Operations Associate](https://isitremote.com/job/188699-operations-associate-at-aphex?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | Australia, Bangladesh, China, Hong Kong SAR China +14 more | 2026-12-11 |
 | Learnlight | [Assistant Controller, English Speaker (Remote)](https://isitremote.com/job/213266-assistant-controller-english-speaker-remote-at-learnlight?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-11 |
@@ -123,39 +157,26 @@ Remote internships and entry-level jobs open to people in India (but not worldwi
 | Jobgether | [Sales Operations & Executive Assistant](https://isitremote.com/job/125101-sales-operations-and-executive-assistant-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-09 |
 | Jobgether | [Customer Success Associate (Technical Implementation)](https://isitremote.com/job/25392-customer-success-associate-technical-implementation-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-09 |
 | Jobgether | [Accountant I](https://isitremote.com/job/23095-accountant-i-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-09 |
-| Jobgether | [Associate Engineer (C++ Developer)](https://isitremote.com/job/23434-associate-engineer-c-developer-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-08 |
 | Jobgether | [Acquisition & Executive Operations Assistant Virtual Assistant](https://isitremote.com/job/23264-acquisition-and-executive-operations-assistant-virtual-assistant-at-jo?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-08 |
 | Jobgether | [Associate Business Systems Analyst - Finance systems](https://isitremote.com/job/23339-associate-business-systems-analyst-finance-systems-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-08 |
 | Jobgether | [Account Receivable Associate](https://isitremote.com/job/23453-account-receivable-associate-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-08 |
 | Jobgether | [Customer Service Associate](https://isitremote.com/job/25106-customer-service-associate-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-08 |
 | Fresh Prints | [Sales Operations & Executive Assistant](https://isitremote.com/job/169387-sales-operations-and-executive-assistant-at-fresh-prints?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-07 |
-| Jobgether | [Back Office Operations Virtual Assistant](https://isitremote.com/job/22895-back-office-operations-virtual-assistant-at-jobgether?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-07 |
 | Manifest Health | [Assistant Project Coordinator (Qualitative/Quantitative)](https://isitremote.com/job/90968-assistant-project-coordinator-qualitative-quantitative-at-manifest-hea?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-07 |
 | Cuculus India | [Technical Support-Internship](https://isitremote.com/job/395941-technical-support-internship-at-cuculus-india?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-04 |
 | Precision AQ | [MLR Submission Support Associate I](https://isitremote.com/job/164199-mlr-submission-support-associate-i-at-precision-aq?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-03 |
 | Precision Medicine Group | [MLR Submission Support Associate I](https://isitremote.com/job/133867-mlr-submission-support-associate-i-at-precision-medicine-group?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-03 |
 | atlys | [Growth Intern](https://isitremote.com/job/101941-growth-intern-at-atlys?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-02 |
 | Weekday AI | [Junior Transactional Attorney](https://isitremote.com/job/28540-junior-transactional-attorney-at-weekday-ai?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India, United States | 2026-12-02 |
-| Segal McCambridge | [Associate Attorney - General Litigation - INDIANA](https://isitremote.com/job/64322-associate-attorney-general-litigation-indiana-at-segal-mccambridge?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-01 |
-| Sago | [Panel Helpdesk Trainee - (Voice)](https://isitremote.com/job/179695-panel-helpdesk-trainee-voice-at-sago?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-01 |
-| Sago | [Panel Helpdesk Trainee - Voice](https://isitremote.com/job/179694-panel-helpdesk-trainee-voice-at-sago?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-01 |
 | Sago | [Panel Helpdesk Trainee (Voice)](https://isitremote.com/job/179692-panel-helpdesk-trainee-voice-at-sago?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-01 |
+| Sago | [Panel Helpdesk Trainee - Voice](https://isitremote.com/job/179694-panel-helpdesk-trainee-voice-at-sago?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-01 |
+| Sago | [Panel Helpdesk Trainee - (Voice)](https://isitremote.com/job/179695-panel-helpdesk-trainee-voice-at-sago?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-12-01 |
 | Proximity Works | [Unpaid Intern / Volunteer - Lead, Monitoring, Evaluation & Learning (MEL)](https://isitremote.com/job/118833-unpaid-intern-volunteer-lead-monitoring-evaluation-and-learning-mel-at?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-29 |
+| CLANX | [Technical Recruiter Intern - Remote](https://isitremote.com/job/74659-technical-recruiter-intern-remote-at-clanx?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-28 |
 | CLANX | [Social Media Intern (Instagram) - Remote](https://isitremote.com/job/74658-social-media-intern-instagram-remote-at-clanx?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-28 |
 | Side | [Trainee Technical Support Representative - Freelancer /Talent Pool](https://isitremote.com/job/56123-trainee-technical-support-representative-freelancer-talent-pool-at-sid?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-27 |
-| Gusti Leder GmbH | [HR Assistant \| Remote](https://isitremote.com/job/59677-hr-assistant-remote-at-gusti-leder-gmbh?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-26 |
-| Keywords Studios | [Tools Assistant](https://isitremote.com/job/59509-tools-assistant-at-keywords-studios?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-26 |
-| Weekday AI | [Business Development Associate](https://isitremote.com/job/28285-business-development-associate-at-weekday-ai?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-25 |
-| ProArch | [Security Engineer I](https://isitremote.com/job/205550-security-engineer-i-at-proarch?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-25 |
-| Alphanumeric Systems | [Pharmacovigilance (PV) Safety Quality Technical Associate – Hybrid – Bengaluru, India](https://isitremote.com/job/68028-pharmacovigilance-pv-safety-quality-technical-associate-hybrid-bengalu?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-24 |
-| Solvative | [Digital Marketing Intern](https://isitremote.com/job/147363-digital-marketing-intern-at-solvative?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-24 |
-| Weekday AI | [Personal Executive Assistant](https://isitremote.com/job/28326-personal-executive-assistant-at-weekday-ai?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-20 |
-| Sanctuary | [Associate - Capital Markets](https://isitremote.com/job/169945-associate-capital-markets-at-sanctuary?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | United Arab Emirates, India | 2026-11-19 |
-| Pavago | [Executive Assistant / Operations Assistant](https://isitremote.com/job/10497-executive-assistant-operations-assistant-at-pavago?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India, Kenya, Sri Lanka, Philippines +1 more | 2026-11-18 |
-| SAP IT Business Systeme | [Sales Development Associate-(AI Expertise)](https://isitremote.com/job/153393-sales-development-associate-ai-expertise-at-sap-it-business-systeme?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-16 |
-| LRN Corporation | [Japanese-Speaking Technical Support Associate](https://isitremote.com/job/193831-japanese-speaking-technical-support-associate-at-lrn-corporation?utm_source=github&utm_medium=list&utm_campaign=new-grad-remote-jobs) | India | 2026-11-16 |
 
-_Last updated: 2026-12-14._
+_Last updated: 2026-12-16._
 <!-- LIST:END -->
 
 ## About this list
